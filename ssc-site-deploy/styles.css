@@ -405,3 +405,22 @@ fieldset legend{
 }
 .video-note a{font-weight:600; text-decoration:none;}
 .video-note a:hover{color:var(--brass);}
+
+/* ---------- Recent work gallery ---------- */
+.recent-work{padding:72px 0 80px; border-top:1px solid var(--rule);}
+.recent-work h2{font-family:var(--font-head); font-size:clamp(1.6rem,3vw,2.2rem); margin-bottom:8px;}
+.recent-work-intro{color:var(--steel); margin-bottom:12px;}
+.work-group-title{font-size:1.05rem; margin:40px 0 16px; padding-bottom:10px; border-bottom:2px solid var(--brass);}
+.work-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+.work-item{margin:0;}
+.work-item a{display:block; overflow:hidden; border:1px solid var(--rule);}
+.work-item img{display:block; width:100%; aspect-ratio:4/3; object-fit:cover; transition:transform .25s ease;}
+.work-item a:hover img{transform:scale(1.03);}
+.work-item figcaption{font-size:0.9rem; color:var(--steel); margin-top:8px; line-height:1.35;}
+.lightbox{position:fixed; inset:0; margin:auto; width:fit-content; height:fit-content; border:0; padding:0; background:transparent; max-width:min(92vw,1100px); max-height:92vh; overflow:visible;}
+.lightbox::backdrop{background:rgba(10,10,10,.85);}
+.lightbox img{display:block; max-width:100%; max-height:84vh; margin:0 auto;}
+.lightbox p{color:#fff; text-align:center; margin-top:10px; font-size:0.95rem;}
+.lightbox-close{position:absolute; top:-14px; right:-14px; width:36px; height:36px; border-radius:50%; border:0; background:var(--brass); color:#fff; font-size:1.4rem; line-height:1; cursor:pointer;}
+@media (max-width: 860px){ .work-grid{grid-template-columns:repeat(2,1fr); gap:14px;} }
+@media (max-width: 520px){ .work-grid{grid-template-columns:1fr;} }

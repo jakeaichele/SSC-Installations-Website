@@ -60,6 +60,7 @@
         </ul>
       </div>
       <div class="service-group">
+        <img class="service-group-photo" src="images/work/pharmacy-window-deal-drawer.jpg" alt="Pharmacy drive-up window and deal drawer retrofit">
         <h3>Retail, Grocery &amp; Pharmacy</h3>
         <ul>
           <li>Self-Checkout Unit Installation</li>
@@ -69,7 +70,7 @@
         </ul>
       </div>
       <div class="service-group">
-        <img class="service-group-photo" src="images/services/construction.jpg" alt="Turnkey construction site work in progress">
+        <img class="service-group-photo" src="images/work/bollard-pad-extension.jpg" alt="Concrete pad extension with new guard posts at a drive-up lane">
         <h3>Construction &amp; Site Work</h3>
         <ul>
           <li>Turn Key Construction Projects</li>
@@ -93,6 +94,38 @@
     </div>
   </div>
 </section>
+
+<section class="recent-work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <p class="recent-work-intro">A sample of recent installs and site work across the Midwest.</p>
+    <h3 class="work-group-title">Financial Institutions</h3>
+    <div class="work-grid">
+        <figure class="work-item"><a href="images/work/dual-tta-atms.jpg" data-caption="Dual through-the-wall ATMs with panel surround"><img src="images/work/dual-tta-atms.jpg" alt="Dual through-the-wall ATMs with panel surround" loading="lazy"></a><figcaption>Dual through-the-wall ATMs with panel surround</figcaption></figure>
+        <figure class="work-item"><a href="images/work/vat-new-construction.jpg" data-caption="Video teller (VAT) install in new construction"><img src="images/work/vat-new-construction.jpg" alt="Video teller (VAT) install in new construction" loading="lazy"></a><figcaption>Video teller (VAT) install in new construction</figcaption></figure>
+        <figure class="work-item"><a href="images/work/vat-two-way-video.jpg" data-caption="VAT lanes with two-way video"><img src="images/work/vat-two-way-video.jpg" alt="VAT lanes with two-way video" loading="lazy"></a><figcaption>VAT lanes with two-way video</figcaption></figure>
+        <figure class="work-item"><a href="images/work/safe-new-construction.jpg" data-caption="Safe install in a new branch"><img src="images/work/safe-new-construction.jpg" alt="Safe install in a new branch" loading="lazy"></a><figcaption>Safe install in a new branch</figcaption></figure>
+        <figure class="work-item"><a href="images/work/night-drop-install.jpg" data-caption="Night depository installation"><img src="images/work/night-drop-install.jpg" alt="Night depository installation" loading="lazy"></a><figcaption>Night depository installation</figcaption></figure>
+    </div>
+    <h3 class="work-group-title">Retail, Grocery &amp; Pharmacy</h3>
+    <div class="work-grid">
+        <figure class="work-item"><a href="images/work/loop-sensor-install.jpg" data-caption="Drive-thru vehicle loop sensor"><img src="images/work/loop-sensor-install.jpg" alt="Drive-thru vehicle loop sensor" loading="lazy"></a><figcaption>Drive-thru vehicle loop sensor</figcaption></figure>
+        <figure class="work-item"><a href="images/work/trax-system-drive-up.jpg" data-caption="Pharmacy Trax carrier system, drive-up side"><img src="images/work/trax-system-drive-up.jpg" alt="Pharmacy Trax carrier system, drive-up side" loading="lazy"></a><figcaption>Pharmacy Trax carrier system, drive-up side</figcaption></figure>
+        <figure class="work-item"><a href="images/work/trax-system-pharmacy-interior.jpg" data-caption="Trax carrier system, pharmacy side"><img style="object-position:center 72%" src="images/work/trax-system-pharmacy-interior.jpg" alt="Trax carrier system, pharmacy side" loading="lazy"></a><figcaption>Trax carrier system, pharmacy side</figcaption></figure>
+    </div>
+    <h3 class="work-group-title">Construction &amp; Site Work</h3>
+    <div class="work-grid">
+        <figure class="work-item"><a href="images/work/atm-pad-bollards.jpg" data-caption="ATM pad prep with new guard posts"><img src="images/work/atm-pad-bollards.jpg" alt="ATM pad prep with new guard posts" loading="lazy"></a><figcaption>ATM pad prep with new guard posts</figcaption></figure>
+        <figure class="work-item"><a href="images/work/atm-pad-rework.jpg" data-caption="ATM pad rework ahead of a new install"><img src="images/work/atm-pad-rework.jpg" alt="ATM pad rework ahead of a new install" loading="lazy"></a><figcaption>ATM pad rework ahead of a new install</figcaption></figure>
+    </div>
+    <h3 class="work-group-title">Residential &amp; Specialty Moves</h3>
+    <div class="work-grid">
+        <figure class="work-item"><a href="images/work/residential-safe-move.jpg" data-caption="Residential safe move, loaded and secured"><img src="images/work/residential-safe-move.jpg" alt="Residential safe move, loaded and secured" loading="lazy"></a><figcaption>Residential safe move, loaded and secured</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<dialog class="lightbox" id="lightbox"><button class="lightbox-close" aria-label="Close">&times;</button><img alt=""><p></p></dialog>
 
 <section class="services-note">
   <div class="wrap">
@@ -130,5 +163,15 @@
   <div class="foot-bottom">&copy; 2026 S.S.C. Installations, Inc.</div>
 </footer>
 
+<script>
+(function(){
+  var d=document.getElementById('lightbox'); if(!d||!d.showModal) return;
+  var im=d.querySelector('img'), cap=d.querySelector('p');
+  document.querySelectorAll('.work-item a').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault(); im.src=a.getAttribute('href'); im.alt=a.dataset.caption; cap.textContent=a.dataset.caption; d.showModal();});
+  });
+  d.addEventListener('click',function(e){ if(e.target===d||e.target.classList.contains('lightbox-close')) d.close(); });
+})();
+</script>
 </body>
 </html>
